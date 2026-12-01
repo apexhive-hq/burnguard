@@ -1,0 +1,55 @@
+{
+  "name": "burnguard",
+  "mcpName": "io.github.apexhive-hq/burnguard",
+  "version": "1.0.0",
+  "description": "Local-first AI API and agent spend circuit breaker. Point your SDK base URL at a loopback gateway to meter usage, detect anomalies, and trip the circuit before a bill runs away.",
+  "license": "MIT",
+  "author": "ApexHive Labs <apexhive.hq@proton.me>",
+  "homepage": "https://github.com/apexhive-hq/burnguard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apexhive-hq/burnguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apexhive-hq/burnguard/issues"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "burnguard": "./dist/src/cli.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE",
+    "burnguard.config.example.json",
+    "pricing.example.json",
+    "examples",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "build:prod": "tsc",
+    "test": "tsc && node --test ./dist/tests/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "gateway",
+    "circuit-breaker",
+    "budget",
+    "openai",
+    "anthropic",
+    "gemini",
+    "mcp"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  }
+}

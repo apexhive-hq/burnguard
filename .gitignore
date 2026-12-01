@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+.env
+.env.*
+*.log
+BURNGUARD.KILL
+.burnguard/
+coverage/

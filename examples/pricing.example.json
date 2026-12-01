@@ -1,0 +1,60 @@
+{
+  "currency": "USD",
+  "unit": "micro_usd_per_million_tokens",
+  "notes": "Estimates only. Override any model. If an upstream response includes an explicit cost field, that value is preferred.",
+  "models": {
+    "gpt-4o": {
+      "prompt": 2500000,
+      "completion": 10000000
+    },
+    "gpt-4o-mini": {
+      "prompt": 150000,
+      "completion": 600000
+    },
+    "gpt-4.1": {
+      "prompt": 2000000,
+      "completion": 8000000
+    },
+    "o4-mini": {
+      "prompt": 1100000,
+      "completion": 4400000
+    },
+    "claude-sonnet-4-5": {
+      "prompt": 3000000,
+      "completion": 15000000
+    },
+    "claude-3-5-haiku-latest": {
+      "prompt": 800000,
+      "completion": 4000000
+    },
+    "claude-3-5-sonnet-latest": {
+      "prompt": 3000000,
+      "completion": 15000000
+    },
+    "gemini-2.5-pro": {
+      "prompt": 1250000,
+      "completion": 10000000
+    },
+    "gemini-2.5-flash": {
+      "prompt": 300000,
+      "completion": 2500000
+    },
+    "gemini-1.5-flash": {
+      "prompt": 75000,
+      "completion": 300000
+    },
+    "llama-3.3-70b-versatile": {
+      "prompt": 590000,
+      "completion": 790000
+    },
+    "default": {
+      "prompt": 1000000,
+      "completion": 3000000
+    },
+    "embedding-default": {
+      "prompt": 100000,
+      "completion": 0
+    }
+  },
+  "genericRequestMicroUsd": "1000"
+}

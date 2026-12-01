@@ -1,0 +1,71 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 8787
+  },
+  "dataDir": ".burnguard",
+  "dbPath": ".burnguard/burnguard.db",
+  "logPath": ".burnguard/burnguard.log",
+  "killFile": ".burnguard/BURNGUARD.KILL",
+  "timezone": "UTC",
+  "allowPrivateUpstreams": false,
+  "allowPrivateWebhooks": false,
+  "providers": {
+    "openai": {
+      "baseUrl": "https://api.openai.com"
+    },
+    "anthropic": {
+      "baseUrl": "https://api.anthropic.com"
+    },
+    "google": {
+      "baseUrl": "https://generativelanguage.googleapis.com"
+    },
+    "groq": {
+      "baseUrl": "https://api.groq.com"
+    },
+    "together": {
+      "baseUrl": "https://api.together.xyz"
+    },
+    "openrouter": {
+      "baseUrl": "https://openrouter.ai/api"
+    }
+  },
+  "customUpstreams": [],
+  "budgets": {
+    "global": {
+      "hourlyMicroUsd": null,
+      "dailyMicroUsd": "50000000",
+      "monthlyMicroUsd": null,
+      "totalMicroUsd": null,
+      "conversationMicroUsd": null,
+      "hourlyTokens": null,
+      "dailyTokens": null
+    }
+  },
+  "rateLimits": {
+    "requestsPerMinute": 120,
+    "microUsdPerMinute": "5000000"
+  },
+  "spike": {
+    "enabled": true,
+    "shortWindowSeconds": 60,
+    "baselineWindowSeconds": 600,
+    "multiplier": 5
+  },
+  "loop": {
+    "enabled": true,
+    "windowSeconds": 30,
+    "threshold": 8
+  },
+  "models": {
+    "allow": [],
+    "deny": []
+  },
+  "circuit": {
+    "halfOpenAfterMs": 0,
+    "halfOpenMaxProbes": 1
+  },
+  "webhooks": [],
+  "pricingFile": "pricing.example.json",
+  "bodyLimitBytes": 16777216
+}
